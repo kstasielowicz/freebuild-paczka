@@ -1,0 +1,178 @@
+{
+ "car.engine.r6t.low": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_r6t_low",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.r6t.mid": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_r6t_mid",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.r6t.high": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_r6t_high",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.v8.low": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_v8_low",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.v8.mid": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_v8_mid",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.v8.high": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_v8_high",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.i4.low": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_i4_low",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.i4.mid": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_i4_mid",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.i4.high": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_i4_high",
+    "stream": false
+   }
+  ]
+ },
+ "car.turbo": {
+  "sounds": [
+   {
+    "name": "freebuild:car/turbo",
+    "stream": false
+   }
+  ]
+ },
+ "car.bov": {
+  "sounds": [
+   {
+    "name": "freebuild:car/bov_a",
+    "stream": false
+   },
+   {
+    "name": "freebuild:car/bov_b",
+    "stream": false
+   }
+  ]
+ },
+ "car.backfire": {
+  "sounds": [
+   {
+    "name": "freebuild:car/backfire_a",
+    "stream": false
+   },
+   {
+    "name": "freebuild:car/backfire_b",
+    "stream": false
+   }
+  ]
+ },
+ "car.skid": {
+  "sounds": [
+   {
+    "name": "freebuild:car/skid",
+    "stream": false
+   }
+  ]
+ },
+ "car.horn": {
+  "sounds": [
+   {
+    "name": "freebuild:car/horn",
+    "stream": false
+   }
+  ]
+ },
+ "car.start": {
+  "sounds": [
+   {
+    "name": "freebuild:car/start",
+    "stream": false
+   }
+  ]
+ },
+ "car.start_ok": {
+  "sounds": [
+   {
+    "name": "freebuild:car/start_ok",
+    "stream": false
+   }
+  ]
+ },
+ "car.stop": {
+  "sounds": [
+   {
+    "name": "freebuild:car/stop",
+    "stream": false
+   }
+  ]
+ },
+ "car.stall": {
+  "sounds": [
+   {
+    "name": "freebuild:car/stall",
+    "stream": false
+   }
+  ]
+ },
+ "car.shift": {
+  "sounds": [
+   {
+    "name": "freebuild:car/shift",
+    "stream": false
+   }
+  ]
+ },
+ "car.nitro": {
+  "sounds": [
+   {
+    "name": "freebuild:car/nitro",
+    "stream": false
+   }
+  ]
+ },
+ "car.crash": {
+  "sounds": [
+   {
+    "name": "freebuild:car/crash",
+    "stream": false
+   }
+  ]
+ }
+}
