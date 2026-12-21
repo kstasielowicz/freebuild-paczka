@@ -1,76 +1,4 @@
 {
- "car.engine.r6t.low": {
-  "sounds": [
-   {
-    "name": "freebuild:car/engine_r6t_low",
-    "stream": false
-   }
-  ]
- },
- "car.engine.r6t.mid": {
-  "sounds": [
-   {
-    "name": "freebuild:car/engine_r6t_mid",
-    "stream": false
-   }
-  ]
- },
- "car.engine.r6t.high": {
-  "sounds": [
-   {
-    "name": "freebuild:car/engine_r6t_high",
-    "stream": false
-   }
-  ]
- },
- "car.engine.v8.low": {
-  "sounds": [
-   {
-    "name": "freebuild:car/engine_v8_low",
-    "stream": false
-   }
-  ]
- },
- "car.engine.v8.mid": {
-  "sounds": [
-   {
-    "name": "freebuild:car/engine_v8_mid",
-    "stream": false
-   }
-  ]
- },
- "car.engine.v8.high": {
-  "sounds": [
-   {
-    "name": "freebuild:car/engine_v8_high",
-    "stream": false
-   }
-  ]
- },
- "car.engine.i4.low": {
-  "sounds": [
-   {
-    "name": "freebuild:car/engine_i4_low",
-    "stream": false
-   }
-  ]
- },
- "car.engine.i4.mid": {
-  "sounds": [
-   {
-    "name": "freebuild:car/engine_i4_mid",
-    "stream": false
-   }
-  ]
- },
- "car.engine.i4.high": {
-  "sounds": [
-   {
-    "name": "freebuild:car/engine_i4_high",
-    "stream": false
-   }
-  ]
- },
  "car.turbo": {
   "sounds": [
    {
@@ -171,6 +99,294 @@
   "sounds": [
    {
     "name": "freebuild:car/crash",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.r6t.0a": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_r6t_0a",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.r6t.0b": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_r6t_0b",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.r6t.1a": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_r6t_1a",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.r6t.1b": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_r6t_1b",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.r6t.2a": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_r6t_2a",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.r6t.2b": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_r6t_2b",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.r6t.3a": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_r6t_3a",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.r6t.3b": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_r6t_3b",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.r6t.4a": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_r6t_4a",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.r6t.4b": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_r6t_4b",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.r6t.5a": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_r6t_5a",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.r6t.5b": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_r6t_5b",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.v8.0a": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_v8_0a",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.v8.0b": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_v8_0b",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.v8.1a": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_v8_1a",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.v8.1b": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_v8_1b",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.v8.2a": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_v8_2a",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.v8.2b": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_v8_2b",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.v8.3a": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_v8_3a",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.v8.3b": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_v8_3b",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.v8.4a": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_v8_4a",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.v8.4b": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_v8_4b",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.v8.5a": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_v8_5a",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.v8.5b": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_v8_5b",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.i4.0a": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_i4_0a",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.i4.0b": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_i4_0b",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.i4.1a": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_i4_1a",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.i4.1b": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_i4_1b",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.i4.2a": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_i4_2a",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.i4.2b": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_i4_2b",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.i4.3a": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_i4_3a",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.i4.3b": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_i4_3b",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.i4.4a": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_i4_4a",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.i4.4b": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_i4_4b",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.i4.5a": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_i4_5a",
+    "stream": false
+   }
+  ]
+ },
+ "car.engine.i4.5b": {
+  "sounds": [
+   {
+    "name": "freebuild:car/engine_i4_5b",
     "stream": false
    }
   ]
