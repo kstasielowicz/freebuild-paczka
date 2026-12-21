@@ -1,0 +1,67 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "freebuild:icons/ranga_gracz.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": ["\uE000"]
+    },
+    {
+      "type": "bitmap",
+      "file": "freebuild:icons/ranga_vip.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": ["\uE001"]
+    },
+    {
+      "type": "bitmap",
+      "file": "freebuild:icons/ranga_svip.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": ["\uE002"]
+    },
+    {
+      "type": "bitmap",
+      "file": "freebuild:icons/ranga_jrmod.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": ["\uE003"]
+    },
+    {
+      "type": "bitmap",
+      "file": "freebuild:icons/ranga_mod.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": ["\uE004"]
+    },
+    {
+      "type": "bitmap",
+      "file": "freebuild:icons/ranga_admin.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": ["\uE005"]
+    },
+    {
+      "type": "bitmap",
+      "file": "freebuild:icons/ranga_wlasciciel.png",
+      "ascent": 8,
+      "height": 10,
+      "chars": ["\uE006"]
+    },
+    {
+      "type": "bitmap",
+      "file": "freebuild:icons/moneta.png",
+      "ascent": 7,
+      "height": 8,
+      "chars": ["\uE100"]
+    },
+    {
+      "type": "bitmap",
+      "file": "freebuild:icons/krysztal.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE101"]
+    }
+  ]
+}
