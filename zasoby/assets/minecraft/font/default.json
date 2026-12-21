@@ -3,198 +3,51 @@
     {
       "type": "bitmap",
       "file": "freebuild:icons/ranga_gracz.png",
-      "ascent": 7,
-      "height": 8,
+      "ascent": 8,
+      "height": 9,
       "chars": ["\uE000"]
     },
     {
       "type": "bitmap",
-      "file": "freebuild:icons/w1_ranga_gracz.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": ["\uE010"]
-    },
-    {
-      "type": "bitmap",
-      "file": "freebuild:icons/w2_ranga_gracz.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": ["\uE020"]
-    },
-    {
-      "type": "bitmap",
-      "file": "freebuild:icons/w3_ranga_gracz.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": ["\uE030"]
-    },
-    {
-      "type": "bitmap",
       "file": "freebuild:icons/ranga_vip.png",
-      "ascent": 7,
-      "height": 8,
+      "ascent": 8,
+      "height": 9,
       "chars": ["\uE001"]
     },
     {
       "type": "bitmap",
-      "file": "freebuild:icons/w1_ranga_vip.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": ["\uE011"]
-    },
-    {
-      "type": "bitmap",
-      "file": "freebuild:icons/w2_ranga_vip.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": ["\uE021"]
-    },
-    {
-      "type": "bitmap",
-      "file": "freebuild:icons/w3_ranga_vip.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": ["\uE031"]
-    },
-    {
-      "type": "bitmap",
       "file": "freebuild:icons/ranga_svip.png",
-      "ascent": 7,
-      "height": 8,
+      "ascent": 8,
+      "height": 9,
       "chars": ["\uE002"]
     },
     {
       "type": "bitmap",
-      "file": "freebuild:icons/w1_ranga_svip.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": ["\uE012"]
-    },
-    {
-      "type": "bitmap",
-      "file": "freebuild:icons/w2_ranga_svip.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": ["\uE022"]
-    },
-    {
-      "type": "bitmap",
-      "file": "freebuild:icons/w3_ranga_svip.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": ["\uE032"]
-    },
-    {
-      "type": "bitmap",
       "file": "freebuild:icons/ranga_jrmod.png",
-      "ascent": 7,
-      "height": 8,
+      "ascent": 8,
+      "height": 9,
       "chars": ["\uE003"]
     },
     {
       "type": "bitmap",
-      "file": "freebuild:icons/w1_ranga_jrmod.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": ["\uE013"]
-    },
-    {
-      "type": "bitmap",
-      "file": "freebuild:icons/w2_ranga_jrmod.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": ["\uE023"]
-    },
-    {
-      "type": "bitmap",
-      "file": "freebuild:icons/w3_ranga_jrmod.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": ["\uE033"]
-    },
-    {
-      "type": "bitmap",
       "file": "freebuild:icons/ranga_mod.png",
-      "ascent": 7,
-      "height": 8,
+      "ascent": 8,
+      "height": 9,
       "chars": ["\uE004"]
     },
     {
       "type": "bitmap",
-      "file": "freebuild:icons/w1_ranga_mod.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": ["\uE014"]
-    },
-    {
-      "type": "bitmap",
-      "file": "freebuild:icons/w2_ranga_mod.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": ["\uE024"]
-    },
-    {
-      "type": "bitmap",
-      "file": "freebuild:icons/w3_ranga_mod.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": ["\uE034"]
-    },
-    {
-      "type": "bitmap",
       "file": "freebuild:icons/ranga_admin.png",
-      "ascent": 7,
-      "height": 8,
+      "ascent": 8,
+      "height": 9,
       "chars": ["\uE005"]
     },
     {
       "type": "bitmap",
-      "file": "freebuild:icons/w1_ranga_admin.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": ["\uE015"]
-    },
-    {
-      "type": "bitmap",
-      "file": "freebuild:icons/w2_ranga_admin.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": ["\uE025"]
-    },
-    {
-      "type": "bitmap",
-      "file": "freebuild:icons/w3_ranga_admin.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": ["\uE035"]
-    },
-    {
-      "type": "bitmap",
       "file": "freebuild:icons/ranga_wlasciciel.png",
-      "ascent": 7,
-      "height": 8,
+      "ascent": 8,
+      "height": 9,
       "chars": ["\uE006"]
-    },
-    {
-      "type": "bitmap",
-      "file": "freebuild:icons/w1_ranga_wlasciciel.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": ["\uE016"]
-    },
-    {
-      "type": "bitmap",
-      "file": "freebuild:icons/w2_ranga_wlasciciel.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": ["\uE026"]
-    },
-    {
-      "type": "bitmap",
-      "file": "freebuild:icons/w3_ranga_wlasciciel.png",
-      "ascent": 8,
-      "height": 9,
-      "chars": ["\uE036"]
     },
     {
       "type": "bitmap",
